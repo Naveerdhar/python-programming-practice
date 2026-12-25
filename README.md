@@ -11,7 +11,7 @@ python3 06-mini-projects/simple_calculator.py
 
 Requires Python 3. No external libraries.
 
-## Index (24 programs)
+## Index (25 programs)
 
 | Program | File |
 |---|---|
@@ -25,6 +25,7 @@ Requires Python 3. No external libraries.
 | [Factorial](02-conditions-loops/factorial.py) | `02-conditions-loops/factorial.py` |
 | [Multiplication Table](02-conditions-loops/multiplication_table.py) | `02-conditions-loops/multiplication_table.py` |
 | [Sum of First N Numbers](02-conditions-loops/sum_of_n_numbers.py) | `02-conditions-loops/sum_of_n_numbers.py` |
+| [Leap Year Check](02-conditions-loops/leap_year.py) | `02-conditions-loops/leap_year.py` |
 | [Prime Number Check](03-functions/prime_check.py) | `03-functions/prime_check.py` |
 | [Fibonacci Series](03-functions/fibonacci_series.py) | `03-functions/fibonacci_series.py` |
 | [Simple Interest Function](03-functions/simple_interest.py) | `03-functions/simple_interest.py` |
